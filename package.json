@@ -1,0 +1,11 @@
+{
+  "name": "previsao-tempo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node tool/start.cjs",
+    "dev": "node tool/start.cjs",
+    "build": "flutter build web --release --no-web-resources-cdn",
+    "test": "flutter test"
+  }
+}
